@@ -118,3 +118,13 @@ form * {
 .formulario-inicio {
   margin: 10px;
 }
+
+.formulario-reg input:focus {
+  border: 5px solid orange;
+  border-radius: 50px;
+}
+
+.formulario-inicio input:focus {
+  border: 5px solid orange;
+  border-radius: 50px;
+}
