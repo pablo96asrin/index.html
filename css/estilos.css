@@ -137,3 +137,21 @@ form * {
   border: 5px solid orange;
   border-radius: 50px;
 }
+
+.publicidad-central img {
+  width: 100%;
+}
+
+.publicidad-central {
+  position: relative;
+}
+
+.boton-publicidad {
+  position: absolute;
+  top: 70%;
+  left: 43%;
+  margin: 10px 20px;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
